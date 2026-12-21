@@ -24,20 +24,38 @@
 // console.log(hello.addCount())
 
 
-const counter = {
-    value: 0,
-    add(amount) {
-        this.value = this.value + amount;
+// const counter = {
+//     value: 0,
+//     add(amount) {
+//         this.value = this.value + amount;
+//         return this;
+//     },
+//     double() {
+//         this.value = this.value * 2;
+//         return this;
+//     },
+//     read() {
+//         return this.value;
+//     },
+// };
+
+// console.log(
+//     counter.add(2).add(3).double().read())
+
+
+const headline = {
+    text: "",
+    word(value) {
+        this.text = this.text + value + " ";
         return this;
     },
-    double() {
-        this.value = this.value * 2;
+    shout() {
+        this.text = this.text.toUpperCase();
         return this;
     },
     read() {
-        return this.value;
+        return this.text.trim();
     },
 };
 
-console.log(
-    counter.add(2).add(3).double().read())
+console.log(headline.word("methods").word("click").shout().read());
