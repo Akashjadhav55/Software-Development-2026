@@ -2,15 +2,13 @@
 // console.log(message)
 // console.log(message.indexOf("o"))
 
-
-
 // let hello = {
 //     name: "akash",
 //     count: 0,
 //     work: function () {
 //         return this.name + "Jadhav"
 //     },
-//     addCount() {
+//     addCount() {q
 //         this.count = this.count + 1
 //         return this.count
 //     }
@@ -22,7 +20,6 @@
 // console.log(hello.addCount())
 // console.log(hello.addCount())
 // console.log(hello.addCount())
-
 
 // const counter = {
 //     value: 0,
@@ -42,20 +39,19 @@
 // console.log(
 //     counter.add(2).add(3).double().read())
 
-
 const headline = {
-    text: "",
-    word(value) {
-        this.text = this.text + value + " ";
-        return this;
-    },
-    shout() {
-        this.text = this.text.toUpperCase();
-        return this;
-    },
-    read() {
-        return this.text.trim();
-    },
+  text: "",
+  word(value) {
+    this.text = this.text + value + " ";
+    return this;
+  },
+  shout() {
+    this.text = this.text.toUpperCase();
+    return this;
+  },
+  read() {
+    return this.text.trim();
+  },
 };
 
 console.log(headline.word("methods").word("click").shout().read());
